@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="fonts.googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+
+/* Project 1 */
+.card {
+    width: 300px; 
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    overflow: hidden; 
+    margin: 1rem;
+    background-color: #fff;
+}
+.card-image {
+    width: 100%;
+    height: auto; 
+    object-fit: cover; 
+}
+.card-content {
+    padding: 1rem;
+}
+.card-title {
+    margin-top: 0;
+    font-size: 1.25rem;
+}
+.card-text {
+    color: #555;
+    font-size: 0.9rem;
+}
+.card-button {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 0.5rem;
+}
+
+/* Project 2 */
+.features-section {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #f69a9a;
+}
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+h2, p {
+  margin-bottom: 20px;
+}
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px; 
+  margin-top: 40px;
+}
+.feature-item {
+  background: #02d7d0;
+  padding: 30px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+.feature-item:hover {
+    transform: translateY(-5px);
+}
+.icon-placeholder {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+/* Project 3 */
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 20px; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    overflow: hidden; 
+    display: flex;
+    flex-direction: column;
+    height: 80vh; 
+    transition: transform 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px); 
+}
+.card img {
+    width: 100%;
+    height: 50vh;
+    display: block;
+}
+.card-content {
+    padding: 16px;
+    flex-grow: 1; 
+    display: flex;
+    flex-direction: column;
+}
+.card h2 {
+    margin-top: 0;
+    font-size: 1.25rem;
+}
+.card p {
+    color: #555;
+    margin-bottom: 16px;
+    flex-grow: 1; 
+}
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    text-align: center;
+    cursor: pointer;
+    margin-top: auto; 
+    align-self: flex-start;
+}
+.btn:hover {
+    background-color: #0056b3;
+}
+
+/* Project 4 */
+
+.product-container {
+    max-width: 1200px;
+    margin: 0 auto; 
+    padding: 2rem 1rem;
+}
+.page-header {
+    text-align: center; 
+}
+.page-header h1 {
+    font-size: 2rem;
+}
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); 
+    gap: 2rem; 
+}
+.product-card {
+    background-color: #fff;
+    padding: 2rem 1.5rem;
+    border-radius: 8px;
+    border: 1px solid white;
+    box-shadow: 0 4px 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+.product-card:hover {
+    transform: translateY(-5px); 
+}
+.product-card img {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    width: 20vw;
+}
+.product h2 {
+    font-size: 1.5rem;
+    color: #007bff;
+    margin-bottom: 0.5rem;
+}
+.product p {
+    color: #555;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+.price-tag {
+    display: inline-block;
+    color: rgb(195, 6, 6);
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* Project 5 */
+.pricing-table-container {
+  display: flex;             
+  justify-content: center;   
+  flex-wrap: wrap;           
+  gap: 20px;                
+  padding: 20px;
+}
+.head{
+  text-align: center;
+}
+.plan-card {
+  flex: 1 1 250px;          
+  background: white;
+  border-radius: 8px;
+  background-image: linear-gradient(to right, purple, lightblue);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;    
+  justify-content: space-between; 
+}
+.plan-card.featured {
+  border: 2px solid #007bff; 
+  transform: scale(1.05);   
+  box-shadow: 0 8px 16px rgba(0, 123, 255, 0.3);
+}
+.price {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+/* Project 6 */
+header {
+    background-color: #8a3003; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    height: 60px; 
+}
+.logo img {
+    width: 7vw;
+    height: 8vh;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+.nav-links li {
+    margin: 0 15px; 
+}
+.nav-links a {
+    color: #ccc;
+    text-decoration: none;
+    padding: 10px 0;
+    transition: color 0.3s ease;
+}
+.nav-links a:hover {
+    background-color: #e6fab8; 
+    color: black;
+}
+.btn-signup {
+    background-color: #007bff; 
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+.btn-signup:hover {
+    background-color: #d0d8e0; 
+}
+
+/* Project 7 */
+ 
+.contact-wrapper {
+    width: 90%;
+    max-width: 1000px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+}
+.contact-info {
+    background-color: #007bff; 
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.contact-info h2 {
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+.contact-info p {
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+.info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.info-item i {
+    margin-right: 15px;
+    width: 30px; 
+}
+.contact-form {
+    padding: 40px;
+}
+.contact-form h2 {
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 1.8rem;
+}
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    display: inline-block;
+    box-sizing: border-box; 
+    font-family: sans-serif;
+}
+.contact-form label {
+    color: #555;
+    font-weight: bold;
+}
+.submit-btn {
+    background-color: #28a745; 
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+}
+.submit-btn:hover {
+    background-color: #218838;
+}
+@media (max-width: 768px) {
+    .contact-container {
+        grid-template-columns: 1fr; 
+    }
+}
+
+/* Project 8 */
+ .newsletter-banner {
+    background-color: #007bff; 
+    color: white;
+    padding: 40px 20px; 
+    text-align: center; 
+    width: 100%;
+    display: flex;
+    justify-content: center; 
+}
+.banner-content {
+    max-width: 600px;
+    width: 100%;
+}
+.banner-content h2 {
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+.banner-content p {
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+.signup-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px; 
+}
+.signup-form input[type="email"] {
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    flex-grow: 1; 
+    max-width: 350px;
+    font-size: 1rem;
+}
+.signup-form button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    background-color: #28a745;
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+}
+.signup-form button:hover {
+    background-color: #1bda45;
+}
+@media (max-width: 500px) {
+    .signup-form {
+        flex-direction: column;
+        align-items: center;
+    }
+    .signup-form input[type="email"] {
+        max-width: 100%;
+        width: 100%;
+    }
+}
+
+
+
+
+    </style>
+</head>
+<body>
+  project - 1
+
+  <div class="card">
+    <img src="swiss.jpg" alt="Beautiful Island" class="card-image">
+    <div class="card-content">
+        <h2 class="card-title">Swiss</h2>
+        <p class="card-text">Experience pristine greneery mountains and unparalleled relaxation in a private villa.</p>
+        <a href="#" class="card-button">Learn More</a>
+    </div>
+  </div>
+
+
+ project - 2
+ <section class="features-section">
+  <div class="container">
+    <h2>Our Features</h2>
+    <div class="feature-grid">
+      <div class="feature-item">
+        <div class="icon-placeholder">🚀</div>
+        <h3>Fast Performance</h3>
+        <p>Experience lightining-fast load times</p>
+      </div>
+      <div class="feature-item">
+        <div class="icon-placeholder">🔒</div>
+        <h3>Secure Platform</h3>
+        <p>Enhanced security to protect your data</p>
+      </div>
+      <div class="feature-item">
+        <div class="icon-placeholder">🌟</div>
+        <h3>Easy Integration</h3>
+        <p>Seamless integration with your tools</p>
+      </div>
+    </div>
+  </div>
+  </section>
+
+
+project - 3
+   <div class="grid-container">
+        <div class="card">
+            <img src="swiss.jpg" alt="Card image 1">
+            <div class="card-content">
+                <h2>Swiss</h2>
+                <p>Swizterland is a place with peace surrounde by mountains.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="bluerose.jpg" alt="Card image 2">
+            <div class="card-content">
+                <h2>Blue Rose</h2>
+                <p>Beautiful Blue Rose that makes us giving a good feel. </p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+         <div class="card">
+            <img src="greenery.jpg" alt="Card image 3">
+            <div class="card-content">
+                <h2>Nature</h2>
+                <p>A waterfalls between the mountains that flows smoothly.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+    </div>
+
+
+ project - 4
+ <div class="product-container">
+    <header class="page-header">
+        <h1>Our Products</h1>
+    </header>
+    <main class="product-grid">
+        <div class="product-card">
+            <img src="wireless.jpg" alt="headphone">
+            <h2>Featured Headphones</h2>
+            <p>High-quality sound with noise cancellation</p>
+            <a href="#" class="price-tag">&#8377 199</a>
+        </div>
+        <div class="product-card">
+            <img src="earbuds.jpg" alt="earbuds">
+            <h2>Wireless Earbuds</h2>
+            <p>Compact and powerful sound</p>
+            <a href="#" class="price-tag">&#8377 799</a>
+        </div>
+        <div class="product-card">
+            <img src="watch.jpg" alt="watch">
+            <h2>Smart Watch</h2>
+            <p>Track fitness and notifications</p>
+            <a href="#" class="price-tag">&#8377 1999</a>
+        </div>
+        </main>
+</div>
+
+ project - 5
+
+ <h1 class="head">Pricing Plan</h1>
+ <div class="pricing-table-container">
+  <div class="plan-card">
+    <h3>Basic</h3>
+    <p class="price">$19<span>/month</span></p>
+    <ul>
+      <li>✅ 10 Users</li>
+      <li>✅ 5GB Storage</li>
+      <li>❌ Phone Support</li>
+    </ul>
+    <button>Choose Plan</button>
+  </div>
+
+  <div class="plan-card featured">
+    <h3>Pro</h3>
+     <p class="price">$49<span>/month</span></p>
+    <ul>
+      <li>✅ Unlimited Users</li>
+      <li>✅ 50GB Storage</li>
+      <li>✅ Phone Support</li>
+    </ul>
+    <button>Choose Plan</button>
+  </div>
+
+  <div class="plan-card">
+    <h3>Enterprise</h3>
+    <p class="price">$99<span>/month</span></p>
+    <ul>
+         <li>✅ All Features</li>
+      <li>✅ Unlimited Storage</li>
+      <li>✅ 24/7 Support</li>
+    </ul>
+    <button>Choose Plan</button>
+  </div>
+</div>
+
+
+  project - 6 
+     <header>
+        <nav class="navbar-container">
+            <div class="logo">
+                <img src="VETRI logo.jpg" alt="vetri">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-button">
+                <a href="#signup" class="btn-signup">Sign Up</a>
+            </div>
+        </nav>
+      </header>
+
+    
+project - 7
+
+  <div class="contact-wrapper">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+                <p>We'd love to hear from you. Please use the form to send us a message or find our contact details below.</p>
+                
+                <div class="info-item">
+                    <i class="material-icons" style="font-size:24px">place</i>
+                    <span>123 Main Street, Cityville, ST 54321</span>
+                </div>
+                <div class="info-item">
+                    <i style="font-size:24px" class="fa">&#xf095;</i>
+                    <span>(123) 456-7890</span>
+                </div>
+                <div class="info-item">
+                    <i style="font-size:24px" class="fa">&#xf0e0;</i>
+                    <span>contact@example.com</span>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h2>Send Us a Message</h2>
+                <form action="#" method="POST">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="fullname" required>
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="emailaddress" required>
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+ project - 8
+ <div class="newsletter-banner">
+  <div class="banner-content">
+    <h2>Subscribe to Our Newsletter</h2>
+    <p>Get the latest updates and exclusive offers delivered to your inbox.</p>
+  </div>
+  <form class="subscribe-form" action="#" method="POST">
+    <input type="email" placeholder="Enter your email address" required>
+    <button type="submit">Subscribe</button>
+  </form>
+</div>
+    
+</body>
+</html>
